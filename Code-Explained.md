@@ -78,3 +78,7 @@ First I assign the pins of the inputs and outputs, being the echo and trigger as
 		break;
 	}
 	}
+
+Added Value:
+
+I completely overhauled the reference code I used for a similar project because the code would not work for my ultrasonic sensor. The code that I have under "Ultrasonic sensor logic" is what I found most effective in reading the proper distance before the RC car hits the obstacle. The obstacle avoidance maneuvering was loosely based on my midterm case statement that I used to create Morse code with an H-bridge, as it is still controls with an H-bridge and the motors act very similarly. Most of this was done via trial and error to find the right amount to delay time with the motors on to properly avoid the obstacle. 
