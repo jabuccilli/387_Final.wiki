@@ -1,4 +1,6 @@
-	// Pin Assignments
+First I assign the pins of the inputs and outputs, being the echo and trigger as well as the forward, backward, left, and right pins.
+
+        // Pin Assignments
 
 	const int trigPin = 13;
 	const int echoPin = 12;
