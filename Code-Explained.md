@@ -40,8 +40,10 @@ Setting pin values.
  	 duration = pulseIn(echoPin, HIGH);
 	 distance = (duration/2) / 29.1; // convert to cm
   	
+
+Once the distance that sensor transmits to the Arduino gets below the set stop distance the obstacle avoidance protocol kicks in. This protocol was limited without the use of the right turn pin, which is why the right pin logic is comment ed out instead of being removed. The protocol tells the car to stop, reverse, and turn left to avoid the impending obstacle.
+
  	 //Obstacle Avoidance Protocal
- 	 
   	if (distance < stopDistance) {
    	 mode = 2;   // Car stops
   	  
