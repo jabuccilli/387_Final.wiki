@@ -9,9 +9,12 @@ First I assign the pins of the inputs and outputs, being the echo and trigger as
 	const int backwardPin = 7;
 	const int forwardPin = 8;
 
+Set distance that triggers the obstacle avoidance manuevering.
 
 	const int stopDistance = 20; // anything less than this and the car either turns left or stops
 	int mode = 0;
+
+Setting pin values.
 
 	void setup() {
  	 // Setting input and output pins
